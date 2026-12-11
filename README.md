@@ -1,6 +1,6 @@
 # Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance
 
-Code for the [paper](https://arxiv.org/pdf/2605.16420) "Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance" presented at MuseKDE 2026.
+Code for the [paper](https://ieeexplore.ieee.org/document/11619308) "Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance" presented at MuseKDE 2026.
 
 We reconstruct missing frames in top-down drone video of autonomous surface vehicles (ASVs) by converting
 the vessels' **GPS telemetry** and a **single reference frame** into a trajectory-guided video with the pre-trained
@@ -116,3 +116,18 @@ not responsible for any use of the information it contains.
 This repository builds on [SG-I2V](https://kmcode1.github.io/Projects/SG-I2V) (Namekata et al., ICLR 2025, [arXiv:2411.04989](https://arxiv.org/abs/2411.04989)),
 [Stable Video Diffusion](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid) and
 [Practical-RIFE](https://github.com/hzwer/Practical-RIFE). Their code and weights are used under their respective licenses and are not redistributed here.
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@INPROCEEDINGS{11619308,
+  author={Bompai, Stelio and Kontopoulos, Ioannis and Spiliopoulos, Giannis and Zissis, Dimitris and Tserpes, Konstantinos},
+  booktitle={2026 27th IEEE International Conference on Mobile Data Management (MDM)},
+  title={Video Reconstruction Using Diffusion-Based Image-to-Video Generation with Trajectory Guidance},
+  year={2026},
+  pages={459-464},
+  doi={10.1109/MDM71479.2026.00076}
+}
+```
