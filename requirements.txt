@@ -1,0 +1,18 @@
+# Conditioning (01), baselines (03), evaluation (04) and scripts.
+# Versions are those used for the paper results (Python 3.12).
+numpy==1.26.4
+pandas==2.3.2
+opencv-python==4.10.0.84
+matplotlib==3.9.2
+Pillow==10.4.0
+torch==2.2.2
+torchvision==0.17.2
+lpips==0.1.4
+piq==0.8.0
+gdown            # only to download the Practical-RIFE weights
+
+# Generation (02) uses SG-I2V's own environment:
+#   pip install -r /path/to/SG-I2V/requirements.txt
+# Baselines (03) also need Practical-RIFE's requirements:
+#   pip install -r /path/to/Practical-RIFE/requirements.txt
+# ffmpeg must be available on the PATH.

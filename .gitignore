@@ -1,0 +1,25 @@
+# Data and generated outputs are not part of the repository
+data/
+outputs/
+
+# Third-party repositories and model weights (clone/download separately)
+SG-I2V/
+Practical-RIFE/
+models--*/
+*.pt
+*.pkl
+*.ckpt
+*.safetensors
+
+# Media (only the README assets are tracked)
+*.mov
+*.MOV
+*.mp4
+*.gif
+!assets/*.gif
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
