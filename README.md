@@ -1,6 +1,6 @@
 # Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance
 
-Code for the paper "Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance" presented at MuseKDE 2026.
+Code for the [paper](https://arxiv.org/pdf/2605.16420) "Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance" presented at MuseKDE 2026.
 
 We reconstruct missing frames in top-down drone video of autonomous surface vehicles (ASVs) by converting
 the vessels' **GPS telemetry** and a **single reference frame** into a trajectory-guided video with the pre-trained
