@@ -1,7 +1,6 @@
 # Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance
 
-Code for the paper by **Stelio Bompai, Ioannis Kontopoulos, Giannis Spiliopoulos, Dimitris Zissis, Konstantinos Tserpes**
-(National Technical University of Athens · University of the Aegean).
+Code for the paper "Video Reconstruction using Diffusion-based Image-to-Video Generation with Trajectory Guidance" presented at MuseKDE 2026.
 
 We reconstruct missing frames in top-down drone video of autonomous surface vehicles (ASVs) by converting
 the vessels' **GPS telemetry** and a **single reference frame** into a trajectory-guided video with the pre-trained
